@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-do list</title>
+    
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-orange-400">
+    <!-- NAVBAR -->
+
+    <nav class="bg-orange-400 shadow-md sticky top-0 z-50 ">
+      <div class="w-auto h-50 px-10 py-3 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-white">
+          Todo <span class="text-blue-500">App</span>
+        </h1>
+
+        <ul class="flex gap-20 font-medium">
+          <li><a href="#" class="hover:text-blue-500">Home</a></li>
+          <li><a href="#" class="hover:text-blue-500">Todos</a></li>
+          <li><a href="#" class="hover:text-blue-500">About</a></li>
+          <li><a href="#" class="hover:text-blue-500">Contact</a></li>
+        </ul>
+
+        <button
+          class="bg-gray-100 text-blue-500 w-20 h-10 rounded-full border-4 font-medium hover:text-orange-700"
+        >
+          Menu
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class=" py-20">
+
+  <!-- Hero Container -->
+  <div class="max-w-6xl mx-auto bg-orange-500 rounded-2xl p-10 flex items-center justify-between gap-16">
+
+    <!-- LEFT CONTENT -->
+
+    <div class="w-1/2">
+      <h1 class="text-5xl font-bold leading-tight mb-6" >Stay Organized With Your <span class="text-white">Daily</span> Tasks </h1>
+        <p class="text-gray-700 mt-5">
+         Keep track of everything you need to do and stay productive every day.
+        </p>
+
+        <div class="mt-20 flex items-center">
+          <button class=" flex items-center bg-blue-500 text-white px-6 py-3 w-15 h-10 rounded hover:bg-blue-700 text-orange-700">Get Started</button>
+        </div>
+          </div>
+
+        <!-- RIGHT SIDE (IMAGE) -->
+  <div class="relative w-1/2 ">
+    <div class="absolute -top-10 -left-10 w-40 h-40 bg-yellow-300 rounded-full blur-2xl opacity-60"></div>
+      <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-yellow-300 rounded-full blur-2xl opacity-60"></div>
+       
+    <img 
+      src="./Checklist-cuate.png" 
+      alt="Todo Illustration"
+      class="w-400 h-400"
+    >
+
+  </div>
+  </div>
+
+  <!-- to insert blobs -->
+  <div class="relative">  
+
+  <div id="todos" class="py-20 grid grid-cols-4 gap-5 max-w-6xl mx-auto">
+
+    <!-- top left blob -->
+    <div class="absolute top-5 left-10 w-64 h-64 bg-yellow-400 rounded-full blur-3xl opacity-50"></div>
+
+    <!-- middle blob -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+              w-64 h-64 bg-yellow-400 rounded-full blur-3xl opacity-40">
+  </div>
+  
+    <div class="absolute bottom-10 right-0 w-64 h-64 bg-yellow-300 rounded-full blur-3xl opacity-60"></div>
+    </div>
+  </div>
+
+    <script src="./api-fetch.js"></script>
+  </body>
+</html>
