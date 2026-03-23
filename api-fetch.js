@@ -18,7 +18,7 @@ async function getAPI() {
         
           <div>
            
-              <h3 class="text-lg font-semibold"><span></span> ${todo.todo}</h3>
+              <h3 class="text-lg font-semibold"> ${todo.todo}</h3>
           </div>
       </div>
 
